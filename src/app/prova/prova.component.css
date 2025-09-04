@@ -1,0 +1,17 @@
+.cerchio {
+  width: 30px;
+  border-radius: 50%;
+  height: 30px;
+  background-color: red;
+  margin-right: 10px;
+  text-align: center;
+  color: black;
+}
+
+.cerchioOnline {
+  background-color: green;
+}
+
+.cerchioOffLine {
+  background-color: red;
+}

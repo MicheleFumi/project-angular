@@ -1,0 +1,59 @@
+<!--
+<ng-template *ngIf="daVedere" ; then bloccoIf; else bloccoElse #name>
+</ng-template>
+<ng-template #bloccoIf>
+  <p>sono visibile</p>
+</ng-template>
+
+<ng-template #bloccoElse>
+  <p>non sono visibile</p>
+</ng-template>
+ -->
+<div>
+  <div
+    *ngFor="
+      let persona of persone;
+      index as i;
+      first as isFirst;
+      last as isLast
+    "
+  >
+    <li [ngStyle]="{ color: persona.colore }">
+      {{ i }} : {{ isFirst }} / {{ isLast }} {{ persona.nome }}
+      <strong>{{ persona.cognome }}</strong>
+
+      <span *ngIf="persona.isOnline">Online</span>
+      <span *ngIf="!persona.isOnline">Not Online</span>
+    </li>
+  </div>
+</div>
+
+<div [ngSwitch]="numero">
+  <p *ngSwitchCase="1">Uno</p>
+  <p *ngSwitchCase="2">Due</p>
+  <p *ngSwitchCase="3">Tre</p>
+  <p *ngSwitchCase="4">Quattro</p>
+  <p *ngSwitchDefault>...Default...</p>
+</div>
+
+<div [ngSwitch]="stringa">
+  <p *ngSwitchCase="'pluto'">pluto</p>
+  <p *ngSwitchCase="'pippo'">pippo</p>
+  <p *ngSwitchCase="'paperino'">paperino</p>
+  <p *ngSwitchCase="'minnie'">minnie</p>
+  <p *ngSwitchDefault>...Default...</p>
+</div>
+
+<ul>
+  <li *ngFor="let persona of persone">
+    <p
+      class="cerchio"
+      [ngStyle]="{
+        'background-color': persona.isOnline ? cerchioOn : cerchioOff
+      }"
+    >
+      1
+    </p>
+    <span>{{ persona.nome }} {{ persona.cognome }}</span>
+  </li>
+</ul>
