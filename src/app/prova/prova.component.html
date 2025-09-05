@@ -8,7 +8,7 @@
 <ng-template #bloccoElse>
   <p>non sono visibile</p>
 </ng-template>
- -->
+
 <div>
   <div
     *ngFor="
@@ -57,3 +57,16 @@
     <span>{{ persona.nome }} {{ persona.cognome }}</span>
   </li>
 </ul>
+
+
+<div *ngFor="let persona of data">
+  <p [ngStyle]="{ color: persona.colore }">
+    {{ persona.nome }} <strong>{{ persona.cognome }}</strong>
+  </p>
+</div>
+
+
+<p>prova componente</p>
+<input #inputSaluti value="ciao" />
+<button (click)="onClick()">Click me</button>
+ -->

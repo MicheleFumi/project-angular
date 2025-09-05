@@ -81,10 +81,12 @@ export class AppComponent implements OnInit {
     this.persone = this.persone0;
   }
   onClick() {
+    console.log('onClick...');
     this.persone = this.persone1;
   }
 
   restore() {
+    console.log('restore...');
     this.persone = this.persone0;
   }
 }

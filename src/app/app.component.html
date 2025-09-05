@@ -1,1 +1,12 @@
-<app-prova> </app-prova>
+<!--
+<button mat-button (click)="onClick()">Update</button>
+<button mat-button (click)="restore()">Restore</button>
+<app-prova [data]="persone"></app-prova>
+-->
+
+<p>ciao benvenuti al {{ title | uppercase }}</p>
+<app-prova-service></app-prova-service>
+<a routerLink="" style="margin-right: 10px">home</a>
+<a routerLink="about" style="margin-right: 10px"> about</a>
+<a routerLink="contact" style="margin-right: 10px">contact</a>
+<router-outlet></router-outlet>
